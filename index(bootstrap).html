@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+    <title>Index Bootstrap</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <div class="navbar-brand"><h1>The Craftfolk</h1><subheading>James Johnston and friends</subheading></div>
+            
+            <div class="navbar-nav">
+                <a class="nav-link" href="index(bootstrap).html">Home</a>
+                <a class="nav-link" href="products(bootstrap).html">Products</a>
+                <a class="nav-link" href="contact(bootstrap).html">Contact</a>
+                <a class="nav-link" href="about(bootstrap).html">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="alert alert-primary text-center">
+            <h1>Welcome to our website!</h1>
+            <subheading><h5>We craft, you buy!</h5></subheading>
+            <p>We don't get a lot of customers so we're really happy to have you here. Enjoy your stay!</p>
+        </div>
+    </div>
+    
+    <div class="container mt-5 w-75">
+        <h2 class="text-center">Our Projects</h2>
+        <div id="featuredCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://i.pinimg.com/1200x/67/0c/36/670c36458bd7fd2702a0561a5c3c28d5.jpg" class="d-block w-100" style="height: 600px; object-fit: cover;" alt="Product 1">
+                    <div class="carousel-caption">
+                        <div class="bg-dark bg-opacity-75 p-3 rounded">
+                            <h5 class="text-white fw-bold">Creativity First!</h5>
+                            <p class="text-white">Description.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://i.pinimg.com/1200x/6e/74/53/6e7453d929c5b7a08c147214b513d9db.jpg" style="height: 600px; object-fit: cover;" class="d-block w-100" alt="Product 2">
+                    <div class="carousel-caption">
+                        <div class="bg-dark bg-opacity-75 p-3 rounded">
+                            <h5 class="text-white fw-bold">It's always something different!</h5>
+                            <p class="text-white">Description.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://svpow.com/wp-content/uploads/2013/04/putting-in-teeth.jpg" style="height: 600px; object-fit: cover;" class="d-block w-100" alt="Product 3">
+                    <div class="carousel-caption">
+                        <div class="bg-dark bg-opacity-75 p-3 rounded">
+                            <h5 class="text-white fw-bold">Handcrafted from the Soul</h5>
+                            <p class="text-white">Description.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <h2 class="text-center">Featured Products</h2>
+        <div class="row">
+            <div class="col-md-4" data-aos="zoom-in">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/1200x/d3/ba/2a/d3ba2a44aa68a584e4f7da8c740ca734.jpg" class="card-img-top" style="height: 600px; object-fit: cover;" alt="image of Bat wing Denim Shorts">
+                    <div class="card-body">
+                        <h5 class="card-title">Bat wing Denim Shorts</h5>
+                        <p class="card-text">Description of Bat wing Denim Shorts.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/736x/bc/d7/69/bcd7698d4f71e9bc40e4046f6a90bf9e.jpg" class="card-img-top" style="height: 600px; object-fit: cover;" alt="image of Bird Fearthers Sweater">
+                    <div class="card-body">
+                        <h5 class="card-title">Bird Fearthers Sweater</h5>
+                        <p class="card-text">Description of Bird Fearthers Sweater.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/1200x/ab/0b/73/ab0b73eaab9a9c3706f7187d3eedfb95.jpg" class="card-img-top" style="height: 600px; object-fit: cover;" alt="image of Skull Sculpture">
+                    <div class="card-body">
+                        <h5 class="card-title">Skull Sculpture</h5>
+                        <p class="card-text">Description of Skull Sculpture.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>&copy; 2026 The Craftfolk. All rights reserved.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init();
+</script>
+</body>
+</html>
